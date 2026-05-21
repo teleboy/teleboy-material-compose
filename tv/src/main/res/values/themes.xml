@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Material3App" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
